@@ -1,0 +1,37 @@
+.interest-form {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.interest-form .field {
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+
+.interest-form button {
+  min-height: 2.75rem;
+}
+
+@media (max-width: 44rem) {
+  #catalog {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+#catalog {
+  display: grid;
+  grid-template-columns:
+    repeat(2, 1fr);
+  gap: 1rem;
+}
+
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  background-color: lightblue;
+  outline: 2px solid red;
+}
