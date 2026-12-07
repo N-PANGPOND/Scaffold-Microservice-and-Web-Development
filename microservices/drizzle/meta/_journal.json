@@ -15,6 +15,13 @@
       "when": 1796268321559,
       "tag": "0001_empty_puck",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796638549064,
+      "tag": "0002_smooth_toxin",
+      "breakpoints": true
     }
   ]
 }
