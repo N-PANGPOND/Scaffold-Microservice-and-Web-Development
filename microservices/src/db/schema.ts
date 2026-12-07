@@ -4,7 +4,7 @@ export const products = sqliteTable("products", {
   id: text("id").primaryKey(),
   sku: text("sku").notNull().unique(),
   name: text("name").notNull(),
-  priceCents: integer("price_cents").notNull(),
+  priceSatang: integer("price_satang").notNull(),
   createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
 });
 
