@@ -1,5 +1,6 @@
 import { Elysia, t } from "elysia";
 import { getCatalogProducts } from "./catalog";
+import { authDemoRoutes } from './auth';
 import {
   listProducts,
   createProducts,
@@ -48,6 +49,7 @@ const ProductErrorResponseSchema = t.Object({
 });
 
 export const app = new Elysia()
+  .use(authDemoRoutes)
   .get(
     "/health",
     () => ({ status: "ok" as const }),
