@@ -11,10 +11,30 @@
     <h1>ร้านอุปกรณ์การเรียน</h1>
     <nav aria-label="เมนูหลัก">
       <a href="#catalog">สินค้า</a>
-      <a href="#cart">Shopping Cart</a>
+      <a href="#cart">ตะกร้าตัวอย่าง</a>
     </nav>
   </header>
   <main>
+    <section aria-labelledby="interest-title">
+      <h2 id="interest-title">แบบฟอร์มสินค้าที่สนใจ</h2>
+      <form class="interest-form" action="/week2/index.html" method="get">
+        <div class="field">
+          <label for="product">สินค้าที่สนใจ</label>
+          <select id="product" name="productId" required>
+            <option value="">-- เลือกสินค้า --</option>
+            <option value="notebook">สมุดบันทึก</option>
+            <option value="pen">ปากกาสีน้ำเงิน</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="quantity">จำนวนที่สนใจ</label>
+          <input id="quantity" name="quantity" type="number" min="1" max="5" step="1" value="1" required>
+        </div>
+        <button type="submit">ทดลองส่งข้อมูล</button>
+        <button type="reset">คืนค่าเริ่มต้น</button>
+        <a href="/week2/index.html">เริ่มตัวอย่างใหม่</a>
+      </form>
+    </section>
     <section id="catalog" aria-labelledby="catalog-title">
       <h2 id="catalog-title">รายการสินค้า</h2>
       <article class="product-card">
@@ -40,26 +60,6 @@
       <p id="cart-empty">ยังไม่มีสินค้าในตะกร้า</p>
       <ul id="cart-items" aria-label="สินค้าในตะกร้า"></ul>
       <p id="cart-feedback" role="status" aria-live="polite"></p>
-    </section>
-    <section aria-labelledby="interest-title">
-      <h2 id="interest-title">แบบฟอร์มสินค้าที่สนใจ</h2>
-      <form class="interest-form" action="/week2/index.html" method="get">
-        <div class="field">
-          <label for="product">สินค้าที่สนใจ</label>
-          <select id="product" name="productId" required>
-            <option value="">-- เลือกสินค้า --</option>
-            <option value="notebook">สมุดบันทึก</option>
-            <option value="pen">ปากกาสีน้ำเงิน</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="quantity">จำนวนที่สนใจ</label>
-          <input id="quantity" name="quantity" type="number" min="1" max="5" step="1" value="1" required>
-        </div>
-        <button type="submit">ทดลองส่งข้อมูล</button>
-        <button type="reset">คืนค่าเริ่มต้น</button>
-        <a href="/week2/index.html">เริ่มตัวอย่างใหม่</a>
-      </form>
     </section>
   </main>
   <script type="module" src="/week2/cart.js"></script>
