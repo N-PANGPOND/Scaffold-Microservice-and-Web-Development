@@ -20,7 +20,8 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@types/bun": "1.4.2",
+    "@libsql/client": "^0.18.0",
+    "@types/bun": "^1.5.0",
     "drizzle-kit": "0.31.11",
     "eslint": "10.12.0",
     "typescript": "6.0.2",
